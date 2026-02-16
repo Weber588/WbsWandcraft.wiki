@@ -10,19 +10,6 @@ Wands are containers for your spells, that you can craft and edit at an Artifici
 
 Each type of wand has a different control scheme or casting style, allowing players to choose how best they want to use magic. At an Artificing Table, the player can open the wand's inventory and swap out spell scrolls & modifiers to choose what spells it casts, in what order, and with what controls.
 
-The wand types are:
-* Basic
-* _Apprentice (Not implemented)_
-* Sorcery
-* Wizardry
-* Mage 
-* Wildenwand
-* Broomstick
-* Barbarian
-* _Overload (Not implemented)_
-* _Magician (Not implemented)_
-* _Mimic (Not implemented)_
-
 ### Spell Scrolls
 _Main article: Spells_
 
@@ -30,13 +17,7 @@ Spell Scrolls are items that contain a single castable spell. When put in a Wand
 
 Spell Scrolls can be created at the Artificing Table using their Spellbook, once they've learnt a certain spell. 
 
-To learn spells, players can unlock via a number of (configurable) vanilla features, including:
-* Advancements
-* Entering certain structures
-* Taking/dealing damage of specific types & amounts
-* Killing certain mobs
-* Breaking/placing certain amounts of blocks
-* Right clicking a pre-made scroll found in loot, villager trades, or Piglin bartering
+To learn spells, players can unlock via a number of (configurable) vanilla features, including gaining advancements, stats, or other triggers!
 
 Spells have up to two spell types, from the following list:
 _Main article: Spell Types_
@@ -74,7 +55,7 @@ That's fine! All items are mapped to vanilla textures that look close to the rea
 ## Inspiration/Design Philosophy
 This plugin draws inspiration from Noita for its wand & spell system, but hopes to provide a unique perspective on how magic can be introduced to Minecraft with minimal impact to the world or controls.
 
-It also draws lesser inspiration from Hexcasting and Ars Nouveau, as two mods that 
+It also draws lesser inspiration from Hexcasting and Ars Nouveau, as two mods that integrate magic into survival well!
 
 ## Why not a mod?
 I get a bunch of questions asking me why this isn't a mod on Fabric/Forge, and is instead just a plugin with a resource pack.
