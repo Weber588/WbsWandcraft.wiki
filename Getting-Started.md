@@ -6,6 +6,7 @@ This plugin is (unsurprisingly) built around the use of wands to use magic, but 
 
 ### Wands
 _Main article: Wands_
+
 Wands are containers for your spells, that you can craft and edit at an Artificing Table, a craftable block/workstation for working with magic.
 
 Each type of wand has a different control scheme or casting style, allowing players to choose how best they want to use magic. At an Artificing Table, the player can open the wand's inventory and swap out spell scrolls & modifiers to choose what spells it casts, in what order, and with what controls.
